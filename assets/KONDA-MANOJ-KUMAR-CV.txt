@@ -1,0 +1,9 @@
+Hey there! I'm Manoj, a Frontend Developer who’s obsessed with making the web beautiful.
+
+I got into web development because I love the idea of turning a blank page into something people actually enjoy using. These days I spend most of my time working with React, JavaScript, and Tailwind CSS to build modern, responsive websites and web apps.
+
+For me, good design and good code go hand in hand. I pay attention to the small details — smooth animations, mobile responsiveness, fast loading times — because that’s what makes a website feel professional.
+
+I’m currently hosting my portfolio on a custom domain and learning how to build better user interfaces every day. I’m always open to new projects, collaborations, and learning opportunities.
+
+If you have an idea, let’s turn it into reality!
